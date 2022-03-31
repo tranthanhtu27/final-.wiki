@@ -18,6 +18,7 @@ It helps you to know who committed and what. And help your source code to develo
   _  4. Beautify your CV_
 
 Source Code is always the best proof to show that you are a real developer. If you have a lot of community contributions or have many categories on Github, it will be a huge advantage over other candidates. Because by uploading your projects here, you have created yourself a very trustworthy personal profile.
+
 **II. C++ Technology**
 
 The C++ programming language is an object-oriented programming language (OOP) developed by Bjarne Stroustrup. C++ is a programming language developed on the basis of the C programming language. Therefore, C++ has both a structured programming style like C and an object-oriented style. In many cases, C++ uses a combination of both styles. Therefore, it is considered a "hybrid" language.
